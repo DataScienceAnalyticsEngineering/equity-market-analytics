@@ -1,2 +1,142 @@
 # equity-market-analytics
 Financial Market Data Analysis and Portfolio Risk Assessment using Python
+
+Equity Market Analytics & Portfolio Risk Assessment
+
+Project Overview
+
+This project focuses on financial market data analysis, stock performance evaluation, portfolio optimization, and quantitative risk assessment using Python.
+
+The objective is to analyze historical stock market data, identify statistical relationships between financial assets, construct optimized investment portfolios, and evaluate their performance using quantitative financial metrics.
+
+The project demonstrates practical applications of Python in financial analytics, statistical modeling, data processing, and investment research.
+
+Assets Analyzed
+
+The analysis covers four publicly traded companies:
+
+* AAPL – Apple Inc.
+* MSFT – Microsoft Corporation
+* NVDA – NVIDIA Corporation
+* TSLA – Tesla, Inc.
+
+Technologies & Libraries
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* SciPy
+* yfinance
+* Google Colab
+
+Key Analytical Components
+
+1. Financial Data Analysis
+
+* Historical stock price analysis
+* Daily returns calculation
+* Cumulative performance evaluation
+* Annualized returns
+* Annualized volatility
+
+2. Statistical Analysis
+
+* Correlation matrix
+* Relationships between individual assets
+* Comparative risk and return analysis
+
+3. Portfolio Optimization
+
+* Portfolio weight optimization
+* Risk-return evaluation
+* Sharpe Ratio calculation
+* Comparison of optimized and diversified portfolios
+
+4. Risk Management
+
+* Maximum Drawdown
+* Value at Risk (VaR)
+* Conditional Value at Risk (CVaR)
+* Portfolio volatility assessment
+
+Key Results
+
+Portfolio Comparison
+
+Metric	Portfolio V1	Portfolio V2
+Expected Annual Return	23.54%	19.33%
+Annualized Risk	26.06%	25.06%
+Sharpe Ratio	0.903	0.772
+Maximum Drawdown	-30.97%	-29.17%
+VaR (95%)	-2.37%	-2.30%
+CVaR (95%)	-3.65%	-3.38%
+
+Portfolio Allocation
+
+Portfolio V1 – Optimized Portfolio
+
+* AAPL: 81.96%
+* MSFT: 15.94%
+* NVDA: 2.09%
+* TSLA: 0%
+
+Portfolio V2 – Diversified Portfolio
+
+* AAPL: 40.00%
+* MSFT: 40.00%
+* NVDA: 10.49%
+* TSLA: 9.51%
+
+Individual Stock Performance
+
+Asset	Total Performance
+AAPL	+28.14%
+MSFT	+3.06%
+NVDA	-17.47%
+TSLA	-11.09%
+
+Key Findings
+
+* AAPL demonstrated the strongest performance among the analyzed assets.
+* Portfolio V1 achieved a higher expected return and Sharpe Ratio.
+* Portfolio V2 provided slightly lower volatility and reduced downside risk.
+* Diversification influenced the overall risk-return profile of the portfolios.
+* Quantitative risk metrics provided additional insight beyond traditional return analysis.
+
+Project Structure
+
+equity-market-analytics/
+│
+├── README.md
+│
+├── notebooks/
+│   └── equity_market_analytics.ipynb
+│
+├── images/
+│
+└── requirements.txt
+
+Project Objectives & Skills Demonstrated
+
+This project demonstrates practical experience in:
+
+* Financial data analysis
+* Quantitative investment research
+* Python programming
+* Data processing and statistical analysis
+* Portfolio optimization
+* Financial risk assessment
+* Data visualization
+* Analytical problem-solving
+
+Conclusion
+
+The project illustrates how programming, statistical methods, and quantitative analysis can be applied to financial markets.
+
+It provides a practical foundation for further development in Financial Data Analytics, Investment Research, Quantitative Analysis, and Data Science.
+
+⸻
+
+Disclaimer: This project is intended for educational and analytical purposes only. It does not constitute investment advice or a recommendation to buy or sell financial instruments.
