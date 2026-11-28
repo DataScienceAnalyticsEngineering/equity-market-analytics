@@ -10,7 +10,11 @@ This project focuses on financial market data analysis, stock performance evalua
 The objective is to analyze historical stock market data, identify statistical relationships between financial assets, construct optimized investment portfolios, and evaluate their performance using quantitative financial metrics.
 
 The project demonstrates practical applications of Python in financial analytics, statistical modeling, data processing, and investment research.
+Project Presentation
 
+A comprehensive presentation of the project, including financial data analysis, stock performance evaluation, portfolio optimization, quantitative risk assessment, and key findings.
+
+📄 View Project Presentation (PDF)
 Assets Analyzed
 
 The analysis covers four publicly traded companies:
