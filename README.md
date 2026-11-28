@@ -103,7 +103,15 @@ and Conditional Value at Risk (CVaR).
 
 Key Results
 
-Portfolio Comparison
+Individual Stock Performance
+
+Asset	Total Return	Annualized Return	Annualized Volatility
+AAPL	+28.14%	+28.02%	24.95%
+MSFT	+3.06%	+8.72%	34.09%
+NVDA	-17.47%	-6.29%	52.46%
+TSLA	-11.09%	-0.64%	47.13%
+
+Portfolio Performance Comparison
 
 Metric	Portfolio V1	Portfolio V2
 Expected Annual Return	23.54%	19.33%
@@ -113,16 +121,16 @@ Maximum Drawdown	-30.97%	-29.17%
 VaR (95%)	-2.37%	-2.30%
 CVaR (95%)	-3.65%	-3.38%
 
-Portfolio Allocation
+Portfolio Optimization Results
 
-Portfolio V1 – Optimized Portfolio
+Portfolio V1 – Optimized Allocation
 
 * AAPL: 81.96%
 * MSFT: 15.94%
 * NVDA: 2.09%
-* TSLA: 0%
+* TSLA: 0.00%
 
-Portfolio V2 – Diversified Portfolio
+Portfolio V2 – Diversified Allocation
 
 * AAPL: 40.00%
 * MSFT: 40.00%
