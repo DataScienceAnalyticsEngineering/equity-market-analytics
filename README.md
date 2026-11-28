@@ -54,6 +54,13 @@ Key Analytical Components
 * Correlation matrix
 * Relationships between individual assets
 * Comparative risk and return analysis
+### Stock Correlation Matrix
+
+The correlation matrix illustrates the statistical relationships
+between the selected stocks and provides insights into portfolio
+diversification and asset dependency.
+
+![Stock Correlation Matrix](images/correlation_matrix.PNG)
 
 3. Portfolio Optimization
 
