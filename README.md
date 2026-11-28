@@ -15,9 +15,9 @@ The project demonstrates practical applications of Python in financial analytics
 
 A comprehensive presentation of the project, including financial data analysis, stock performance evaluation, portfolio optimization, quantitative risk assessment, and key findings.
 
-📄 [View Project Presentation (PDF)](./presentation/project_presentation.pdf))
+📄 [View Project Presentation (PDF)](./presentation/project_presentation.pdf)
 
-⬇️ [Download Project Presentation (PDF) ](./presentation/project_presentation.pdf?download=1)
+⬇️ [Download Project Presentation (PDF) ](presentation/project_presentation.pdf?download=1)
 
 Assets Analyzed
 
