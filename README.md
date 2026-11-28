@@ -68,7 +68,12 @@ diversification and asset dependency.
 * Risk-return evaluation
 * Sharpe Ratio calculation
 * Comparison of optimized and diversified portfolios
+### Portfolio Risk vs. Return Comparison
 
+This visualization compares the risk-return profiles
+of two portfolio allocation strategies.
+
+![Portfolio Optimization](images/portfolio_optimization.png)
 4. Risk Management
 
 * Maximum Drawdown
