@@ -74,6 +74,16 @@ This visualization compares the risk-return profiles
 of two portfolio allocation strategies.
 
 ![Portfolio Optimization](images/portfolio_optimization.png)
+### Portfolio Asset Allocation Comparison
+
+This visualization compares the asset allocation
+of the optimized and diversified portfolios.
+
+It illustrates the differences in capital distribution
+across the four selected stocks.
+
+![Portfolio Allocation](images/portfolio_allocation.png)
+
 4. Risk Management
 
 * Maximum Drawdown
