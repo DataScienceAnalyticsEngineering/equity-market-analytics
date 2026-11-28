@@ -96,6 +96,9 @@ AAPL	+28.14%
 MSFT	+3.06%
 NVDA	-17.47%
 TSLA	-11.09%
+### Stock Price Performance
+
+![Stock Price Performance](images/performance_comparison.png)
 
 Key Findings
 
