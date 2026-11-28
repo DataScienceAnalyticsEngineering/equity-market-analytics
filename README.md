@@ -91,6 +91,16 @@ across the four selected stocks.
 * Conditional Value at Risk (CVaR)
 * Portfolio volatility assessment
 
+### Portfolio Risk Metrics Comparison
+
+This visualization compares the downside risk
+characteristics of the optimized and diversified portfolios.
+
+The analysis includes Maximum Drawdown, Value at Risk (VaR),
+and Conditional Value at Risk (CVaR).
+
+![Portfolio Risk Analysis](images/portfolio_risk_analysis.png)
+
 Key Results
 
 Portfolio Comparison
