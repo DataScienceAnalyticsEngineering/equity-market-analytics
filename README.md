@@ -98,7 +98,7 @@ NVDA	-17.47%
 TSLA	-11.09%
 ### Stock Price Performance
 
-![Stock Price Performance](images/performance_comparison.png)
+![Stock Price Performance](images/performance_comparison.PNG)
 
 Key Findings
 
