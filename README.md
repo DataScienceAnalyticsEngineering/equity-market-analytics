@@ -17,7 +17,7 @@ A comprehensive presentation of the project, including financial data analysis, 
 
 📄 [View Project Presentation (PDF)](./presentation/project_presentation.pdf)
 
-⬇️ [Download Project Presentation (PDF) ]## (https://github.com/DataScienceAnalyticsEngineering/equity-market-analytics/raw/refs/heads/main/presentation/project_presentation.pdf)
+⬇️ [Download Project Presentation (PDF)] (https://github.com/DataScienceAnalyticsEngineering/equity-market-analytics/raw/refs/heads/main/presentation/project_presentation.pdf)
 
 Assets Analyzed
 
