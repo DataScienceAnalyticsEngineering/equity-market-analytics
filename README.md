@@ -15,9 +15,9 @@ The project demonstrates practical applications of Python in financial analytics
 
 A comprehensive presentation of the project, including financial data analysis, stock performance evaluation, portfolio optimization, quantitative risk assessment, and key findings.
 
-📄 [View Project Presentation (PDF)](./presentation/project_presentation.pdf)
+[![View Presentation](https://img.shields.io/badge/View-Presentation-blue?style=for-the-badge&logo=adobeacrobatreader)](presentation/project_presentation.pdf)
 
-⬇️ [Download Project Presentation (PDF)] (https://github.com/DataScienceAnalyticsEngineering/equity-market-analytics/raw/refs/heads/main/presentation/project_presentation.pdf)
+[![Download PDF](https://img.shields.io/badge/Download-PDF-red?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/DataScienceAnalyticsEngineering/equity-market-analytics/raw/refs/heads/main/presentation/project_presentation.pdf)
 
 Assets Analyzed
 
